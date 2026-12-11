@@ -1,0 +1,4 @@
+D:/work/os-lab4/build/CMakeFiles/logger.dir
+D:/work/os-lab4/build/CMakeFiles/simulator.dir
+D:/work/os-lab4/build/CMakeFiles/edit_cache.dir
+D:/work/os-lab4/build/CMakeFiles/rebuild_cache.dir
