@@ -582,6 +582,10 @@ CMakeFiles/logger.dir/serial.cpp.obj: D:/work/os-lab4/serial.cpp \
   C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/xtestintrin.h \
   D:/work/os-lab4/serial.hpp
 
+CMakeFiles/logger.dir/storage.cpp.obj: D:/work/os-lab4/storage.cpp
+
+
+D:/work/os-lab4/storage.cpp:
 
 C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/xsavecintrin.h:
 
